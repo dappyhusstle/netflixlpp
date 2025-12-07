@@ -1,0 +1,105 @@
+:root{
+  --red:#e50914;
+  --bg:#0e0e0e;
+  --text:#f5f5f1;
+  --card:#141414;
+  --gray:#9c9c9c;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.page{
+  max-width:640px;
+  margin:0 auto;
+  padding:1.25rem .75rem 3rem;
+}
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:1.75rem 1.4rem;
+  margin-bottom:1.5rem;
+  box-shadow:0 4px 14px rgba(0,0,0,.45);
+}
+.hero-card{
+  text-align:center;
+  padding:2rem 1rem 2.5rem;
+}
+.logo{
+  color:var(--red);
+  font-size:2.4rem;
+  font-weight:700;
+  letter-spacing:1px;
+  margin-bottom:1rem;
+}
+.collage{
+  width:100%;
+  border-radius:12px;
+  margin:0 0 1.8rem;
+}
+.main-title{
+  font-size:2rem;
+  font-weight:700;
+  margin-bottom:.9rem;
+}
+.subtitle{
+  font-size:1rem;
+  margin-bottom:1.5rem;
+  color:var(--gray);
+}
+.button-row{
+  display:flex;
+  gap:1rem;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+.btn{
+  display:inline-block;
+  padding:0.9rem 1.9rem;
+  border-radius:8px;
+  font-weight:600;
+  font-size:1rem;
+  text-align:center;
+  transition:transform .2s ease,opacity .2s ease;
+}
+.btn.primary{
+  background:var(--red);
+  color:#fff;
+}
+.btn.primary:hover{opacity:.9;transform:scale(1.03);}
+.btn.secondary{
+  border:2px solid var(--text);
+  color:var(--text);
+}
+.btn.secondary:hover{background:rgba(255,255,255,0.08);}
+.btn.wide{display:block;width:100%;margin-top:1rem;}
+h3{font-size:1.3rem;margin-bottom:1rem;}
+ol{list-style:none;margin-left:0;padding-left:0;}
+ol li{position:relative;padding-left:2rem;margin-bottom:.65rem;}
+ol li:before{
+  content:counter(step);
+  counter-increment:step;
+  position:absolute;left:0;top:0;
+  width:1.45rem;height:1.45rem;
+  background:var(--red);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.85rem;font-weight:600;
+}
+ol{counter-reset:step;}
+.note{font-size:.88rem;color:var(--gray);}
+ul{list-style:disc inside;}
+ul li{margin-bottom:.65rem;}
+.disclaimer{
+  font-size:.74rem;
+  color:var(--gray);
+  margin-top:1rem;
+}
+@media(min-width:480px){
+  .main-title{font-size:2.3rem;}
+}
